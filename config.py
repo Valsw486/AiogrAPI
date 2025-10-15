@@ -1,0 +1,8 @@
+TOKEN = '8328652219:AAHu6FMMaapPW0JyHJR4sHMlOQeLfwiRIIY'
+
+THE_CAT_API_KEY = "live_ENrmAgKtB6tk3J297esNU44vGmkWiOaRkZvMgAAfdI8rvkPeZidEp8a0AFVAzDlG"
+
+Poly_Key = "YmM9E5PgwGwh9aquriUT_kbUl4z5j94R"
+
+
+
